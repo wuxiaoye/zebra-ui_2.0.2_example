@@ -911,10 +911,11 @@
     --z-tag-large-font-size: var(--z-font-size-md);
     --z-tag-round-radius: var(--z-radius-max);
     --z-tag-danger-color: var(--z-danger-color);
-    --z-tag-primary-color: var(--z-primary-color);
+    --z-tag-primary-color: var(--zzz-primary);
+    --z-tag-primary-light-color: var(--zzz-primary-light);
     --z-tag-success-color: var(--z-success-color);
     --z-tag-warning-color: var(--z-warning-color);
-    --z-tag-default-color: var(--z-gray-6);
+    --z-tag-default-color: var(--zzz-ri-hui_ye-hui-2);
     --z-tag-plain-background: rgba(255, 255, 255, 0);
     --z-tag-close-icon-color: #fff;
     --z-tag-close-icon-plain-color:var(--zzz-ri-ye-tong-hui);
@@ -948,7 +949,7 @@
     --z-tabbar2-text-color: var(--zzz-ri-ye-tong-hui);
     --z-tabbar2-active-text-color: var(--zzz-primary);
     --z-tabbar2-shadow: var(--zzz-shadow);//导航栏外阴影
-    --z-tabbar2-active-item-shadow:  inset 4rpx 4rpx 10rpx #c8d0e7, inset -4rpx -4rpx 10rpx #ffffff; //激活元素块阴影，固定颜色
+    --z-tabbar2-active-item-shadow:  inset 4rpx 4rpx 10rpx var(--zzz-shadow-vars-black), inset -4rpx -4rpx 10rpx var(--zzz-shadow-vars-white); //激活元素块阴影，固定颜色
     
     // uploader 上传
     --z-uploader-size: 160rpx;

@@ -82,6 +82,11 @@
         </z-cell>
         <z-cell title="标记样式" :value-overflow-hidden="false">
           <template #value>
+            <z-tag mark plain type="primary">标签</z-tag>
+          </template>
+        </z-cell>
+        <z-cell title="标记样式-无边框" :value-overflow-hidden="false">
+          <template #value>
             <z-tag mark none-border type="primary">标签</z-tag>
           </template>
         </z-cell>

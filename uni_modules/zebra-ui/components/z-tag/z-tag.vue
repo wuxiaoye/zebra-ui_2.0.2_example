@@ -49,15 +49,6 @@ const onClose = (event: MouseEvent) => {
   emit('close', event)
 }
 
-// type映射主题颜色，和scss变量一一对应
-const typeColorMap: Record<TagType, string> = {
-  default: 'var(--z-tag-default-color)',
-  primary: 'var(--z-tag-primary-color)',
-  danger: 'var(--z-tag-danger-color)',
-  success: 'var(--z-tag-success-color)',
-  warning: 'var(--z-tag-warning-color)'
-}
-
 //关闭图标的样式
 const closeIconStyle = computed(()=>{
     if(props.plain === true || props.noneBorder === true){
@@ -67,11 +58,30 @@ const closeIconStyle = computed(()=>{
     }
 })
 
+// 颜色映射，和scss变量一一对应
+// const textColorMap: Record<TagType, string> = {
+//   default: 'var(--z-tag-default-color)',
+//   //镂空样式、无边框样式，采用更光亮的绿色
+//   primary: 'var(--z-tag-primary-light-color)',
+//   danger: 'var(--z-tag-danger-color)',
+//   success: 'var(--z-tag-success-color)',
+//   warning: 'var(--z-tag-warning-color)'
+// }
+
+// 颜色映射，和scss变量一一对应
+const bgColorMap: Record<TagType, string> = {
+  default: 'var(--z-tag-default-color)',
+  primary: 'var(--z-tag-primary-color)',
+  danger: 'var(--z-tag-danger-color)',
+  success: 'var(--z-tag-success-color)',
+  warning: 'var(--z-tag-warning-color)'
+}
+
 const getStyle = computed(() => {
   // noneBorder 最高优先级
   if (props.noneBorder) {
     // textColor > props.color > type对应的主题色
-    const textColorVal = props.textColor || props.color || typeColorMap[props.type]
+    const textColorVal = props.textColor || props.color || bgColorMap[props.type]
     return {
       color: textColorVal,
       background: 'transparent'
@@ -79,13 +89,13 @@ const getStyle = computed(() => {
   }
   if (props.plain) {
     return {
-      color: props.textColor || props.color || typeColorMap[props.type],
-      borderColor: props.color || typeColorMap[props.type]
+      color: props.textColor || props.color || bgColorMap[props.type],
+      borderColor: props.color || bgColorMap[props.type]
     }
   }
   return {
     color: props.textColor,
-    background: props.color || typeColorMap[props.type]
+    background: props.color || bgColorMap[props.type]
   }
 })
 
