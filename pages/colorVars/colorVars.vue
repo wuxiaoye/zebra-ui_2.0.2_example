@@ -34,15 +34,15 @@
                 { name: '--zzz-ri-hei_ye-bai-2', ri: '#333', ye: '#dedede' },
                 { name: '--zzz-ri-hei_ye-bai-3', ri: '#6f7c94', ye: '#bfbfbf' },
                 { name: '--zzz-ri-hei_ye-bai-4', ri: '#7988a2', ye: '#aaa5a7' },
-                { name: '--zzz-ri-hei_ye-bai-5', ri: 'var(--zzz-greyDark-3)', ye: '#bfbfbf' },
+                { name: '--zzz-ri-hei_ye-bai-5', ri: 'var(--zzz-greyDark)', ye: '#bfbfbf' },
             ]
         },
         {
             title: '基准灰色',
             list: [
-                { name: '--zzz-ri-hui_ye-lv', ri: '#92a1c3', ye: 'var(--zzz-primary)' },
+                { name: '--zzz-ri-hui_ye-lv', ri: 'var(--zzz-greyDark)', ye: 'var(--zzz-primary)' },
                 { name: '--zzz-ri-ye-tong-hui', ri: 'var(--zzz-greyDark)', ye: '#9baacf' },
-                { name: '--zzz-ri-hui_ye-hui-1', ri: '#92a1c3', ye: '#c1babc' },
+                { name: '--zzz-ri-hui_ye-hui-1', ri: 'var(--zzz-greyDark)', ye: '#c1babc' },
                 { name: '--zzz-ri-hui_ye-hui-2', ri: 'var(--zzz-greyDark)', ye: '#7f7f7f' },
             ]
         },
@@ -62,8 +62,8 @@
         {
             title: '非常淡 - 可能用于：禁用状态',
             list: [
-                { name: '--zzz-ri-ji-bai_ye-ji-hei-1', ri: '#c8d0e7', ye: '#444'  , ye_background:'#191919' },
-                { name: '--zzz-ri-ji-bai_ye-ji-hei-2', ri: '#b8cdf4', ye: '#444' , ye_background:'#191919' },
+                { name: '--zzz-ri-ji-bai_ye-ji-hei-1', ri: '#c3c3c3', ye: '#444'  , ye_background:'#191919' },
+                { name: '--zzz-ri-ji-bai_ye-ji-hei-2', ri: '#c8d0e7', ye: '#444' , ye_background:'#191919' },
                 
                 
                 { name: '--zzz-ri-ji-bai_ye-ji-hei-3', ri: '#d8e4f5', ye: '#444'  , ye_background:'#191919' },
@@ -83,15 +83,30 @@
             ]
         },
         {
+            title: '背景颜色',
+            list: [
+                { name: '--z-background', 
+                ri: 'var(--z-background)', ye: '#000' ,
+                    ri_background: 'var(--z-gray-1)',
+                    ye_background: '#000'
+                },
+                { name: '--z-background-2', ri: 'var(--z-background-2)', ye: '#191919' ,
+                    ri_background: 'var(--zzz-greyLight-1)',
+                    ye_background: '#191919'
+                },
+                { name: '--z-background-3', ri: 'var(--z-background-3)', ye: '#37363b',
+                    ri_background: 'var(--z-white)',
+                    ye_background: '#37363b'
+                },
+            ]
+        },
+        {
             title: '其他',
             list: [
                 { name: '--z-text-color', ri: 'var(--z-text-color)', ye: '#f5f5f5' },
                 { name: '--z-text-color-2', ri: 'var(--z-text-color-2)', ye: '#707070' },
                 { name: '--z-text-color-3', ri: 'var(--z-text-color-3)', ye: '#4d4d4d' },
                 { name: '--z-active-color', ri: 'var(--z-active-color)', ye: '#3a3a3c' },
-                { name: '--z-background', ri: 'var(--z-background)', ye: '#000' },
-                { name: '--z-background-2', ri: 'var(--z-background-2)', ye: '#191919' },
-                { name: '--z-background-3', ri: 'var(--z-background-3)', ye: '#37363b' },
             ]
         },
         {

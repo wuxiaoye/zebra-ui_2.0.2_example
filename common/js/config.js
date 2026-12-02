@@ -4,8 +4,8 @@ export default [
     list: [
         {
             path: '/colorVars',
-            title: 'CSS 颜色变量',
-            image: 'style'
+            title: 'CSS颜色变量 颜色对比',
+            image: 'highlight'
         },
       {
         path: '/button',

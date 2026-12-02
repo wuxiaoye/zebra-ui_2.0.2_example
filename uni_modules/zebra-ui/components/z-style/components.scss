@@ -1036,9 +1036,9 @@ page {
     --zzz-greyLight-2: #c8d0e7;
     --zzz-greyLight-3: #bec8e4;
     --zzz-greyLight-4: #aec3e3;
-    --zzz-greyDark: #9baacf; //基准灰色
+    --zzz-greyDark: #92a1c3; //基准灰色
     --zzz-greyDark-2: #95a4c7;
-    --zzz-greyDark-3: #92a1c3;
+    --zzz-greyDark-3: #9baacf; //更浅一些
     
     // Color Palette
     --z-black: #000;
@@ -1098,7 +1098,7 @@ page {
     --zzz-ri-hei_ye-bai-2: #333;
     --zzz-ri-hei_ye-bai-3: #6f7c94;
     --zzz-ri-hei_ye-bai-4: #7988a2;
-    --zzz-ri-hei_ye-bai-5: var(--zzz-greyDark-3);
+    --zzz-ri-hei_ye-bai-5: var(--zzz-greyDark);
     
     //======基准灰色======
     --zzz-ri-hui_ye-lv: var(--zzz-greyDark);
@@ -1147,9 +1147,9 @@ page {
     --zzz-greyLight-2: #7b7a79; //常用于下边阴影
     --zzz-greyLight-3: #595d6b;
     
-    --zzz-greyDark: #9baacf; //基准灰色
+    --zzz-greyDark: #92a1c3; //基准灰色
     --zzz-greyDark-2: #95a4c7;
-    --zzz-greyDark-3: #92a1c3;
+    --zzz-greyDark-3: #9baacf; //更浅一些
     
     //======夜间样式======
     --zzz-shadow-vars-white: #7b7a79; //常用于上边阴影-白色
