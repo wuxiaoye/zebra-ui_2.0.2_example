@@ -10,13 +10,13 @@
     >
       <view class="asc__cube">
         <view
-          v-for="(item, index) in list"
+          v-for="(item, index) in pageCount"
           :key="index"
           class="asc__face"
           :style="faceStyle(index)"
           @click="onFaceClick(index)"
         >
-          <slot name="slide" :item="item" :index="index" :active="index === currentIndex">
+          <slot name="slide" :index="index" :active="index === currentIndex">
             <view class="asc__face-default">Slide {{ index + 1 }}</view>
           </slot>
         </view>
@@ -39,8 +39,8 @@
 export default {
   name: 'ZSwiperCube',
   props: {
-    // 数据源：数组每一项对应立方体的一个面（一页），只用于循环渲染每个面和计算总页数
-    list: { type: Array, default: () => [] },
+    // 立方体面（页）的数量，每一页的内容通过 slide 插槽按 index 渲染
+    pageCount: { type: Number, default: 0 },
     // 当前页索引，支持 v-model；外部修改后会驱动立方体旋转到对应面
     modelValue: { type: Number, default: 0 },
     // 组件容器宽度，任意 CSS 单位，如 '100%'、'100vw'、'750rpx'
@@ -224,13 +224,13 @@ export default {
     },
 
     goNext() {
-      if (this.currentIndex < this.list.length - 1) this.animateTo(this.currentIndex + 1)
+      if (this.currentIndex < this.pageCount - 1) this.animateTo(this.currentIndex + 1)
       else this.dragOffset = 0
     },
 
     slideTo(index) {
       if (this.animating || index === this.currentIndex) return
-      if (index < 0 || index >= this.list.length) return
+      if (index < 0 || index >= this.pageCount) return
       this.animateTo(index)
     },
 

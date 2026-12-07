@@ -3,13 +3,13 @@
     <view class="demo-page">
         <z-swiper-cube
           v-model="activeIndex2"
-          :list="tabbarIcon"
+          :page-count="tabbarIcon.length"
           width="100vw"
           height="100vh"
           :swipeable="false"
           @change="onChange2"
         >
-          <template #slide="{item, index}">
+          <template #slide="{ index }">
             <scroll-view
                 style="height: 100vh;"
               scroll-y
