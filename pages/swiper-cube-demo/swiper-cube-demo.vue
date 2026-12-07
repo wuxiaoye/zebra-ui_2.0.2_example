@@ -6,7 +6,7 @@
           :list="tabbarIcon"
           width="100vw"
           height="100vh"
-          :swipeable="true"
+          :swipeable="false"
           @change="onChange2"
         >
           <template #slide="{item, index}">

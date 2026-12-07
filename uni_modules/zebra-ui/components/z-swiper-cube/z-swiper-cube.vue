@@ -62,7 +62,7 @@ export default {
     // 判定"横向滑动"的最大角度，单位 度；手指滑动方向与水平线的夹角超过该值即视为纵向滑动，交给内部内容自己滚动
     directionAngle: { type: Number, default: 30 },
     // 是否允许手势左右滑动翻页；设为 false 时手势不生效，只能通过 v-model（如 tabbar、按钮）切换页面
-    swipeable: { type: Boolean, default: true }
+    swipeable: { type: Boolean, default: false }
   },
   emits: ['update:modelValue', 'change'],
   data() {
