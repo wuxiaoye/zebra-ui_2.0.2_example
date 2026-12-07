@@ -515,7 +515,7 @@
     {
         "path": "pages/colorVars/colorVars",
         "style": {
-            "navigationBarTitleText": ""
+            "navigationBarTitleText": "颜色规范"
         }
     },
     {

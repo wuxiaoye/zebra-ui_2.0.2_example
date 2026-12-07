@@ -2,13 +2,26 @@
   <DemoPage title="Tabbar">
     <view class="demo-tabbar">
         
-        <view class="py-30 px-10 mb-20">
-            <view class="py-20 pl-20" style="color: var(--greyDark);">新式样式 z-tabbar2</view>
-            <z-tabbar2 v-model="activeTabbar2"  :tabs="['全部评论', '段评']" />
-            
-            <view class="w-100 h-40"></view>
-            <z-tabbar2 v-model="activeTabbar3"  :tabs="['首页', '分类', '购物车', '我的', 'Tab 5']"  @change="change_tabbar2"/>
-        </view>
+      <view class="py-10 px-10 mb-20">
+          <view class="py-20 pl-20" style="color: var(--greyDark);">新式样式 z-tabbar2</view>
+          <z-tabbar2 v-model="activeTabbar2"  :tabs="['全部评论', '段评']" />
+          
+          <view class="w-100 h-40"></view>
+          <z-tabbar2 v-model="activeTabbar3"  :tabs="['首页', '分类', '购物车', '我的', 'Tab 5']"  @change="change_tabbar2"/>
+      </view>
+
+      <view class="py-10 px-10 mb-20">
+          <view class="py-20 pl-20" style="color: var(--greyDark);">新式样式 z-tabbar3</view>
+          <z-tabbar3 v-model="activeTabbar2"  :tabs="['全部评论', '段评']" />
+          
+          <view class="w-100 h-40"></view>
+          <z-tabbar3 v-model="activeTabbar3"  :tabs="['首页', '分类', '购物车', '我的', 'Tab 5']"  @change=""/>
+
+          
+          <view class="py-20 pl-20" style="color: var(--greyDark);"> 横向滚动，自动居中，可以自定义文字之间间距，自定义下横线与文字底部的距离</view>
+
+          <z-tabbar3 v-model="nav_active" :tabs="[ '玄幻', '奇幻', '仙侠', '都市', '历史', '悬疑', '轻小说', '无限流', '军事', '游戏', '体育', '科幻',  '武侠' , '现实']" gap="20rpx" lineGap="6rpx"></z-tabbar3>
+      </view>
         
       <demo-block title="基础用法 + 不要边框">
         <z-tabbar :fixed="false" v-model="active" :border="false">
@@ -175,6 +188,7 @@ const active8 = ref(0)
 const activeName = ref('home')
 const activeTabbar2 = ref(0)
 const activeTabbar3 = ref(0)
+const nav_active = ref(0)
 
 const icon = {
   active: 'https://cdn.zebraui.com/zebra-ui/images/assets/demo-select.png',

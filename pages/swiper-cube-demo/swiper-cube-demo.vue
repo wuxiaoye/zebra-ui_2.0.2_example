@@ -1,10 +1,12 @@
 <template>
-  <view class="demo-page">
+  <z-config-provider :theme="theme">
+    <view class="demo-page">
         <z-swiper-cube
           v-model="activeIndex2"
           :list="tabbarIcon"
           width="100vw"
           height="100vh"
+          :swipeable="true"
           @change="onChange2"
         >
           <template #slide="{item, index}">
@@ -12,11 +14,11 @@
                 style="height: 100vh;"
               scroll-y
             >
-                  <cascaderPage v-if="index === 0" />
-                  <fieldPage v-else-if="index === 1" />
-                  <dialogPage v-else-if="index === 2" />
-                  <cellPage v-else-if="index === 3" />
-                  <buttonPage v-else-if="index === 4" />
+                  <fieldPage v-if="index === 0" />
+                  <dialogPage v-else-if="index === 1" />
+                  <cascaderPage v-else-if="index === 2" />
+                  <buttonPage v-else-if="index === 3" />
+                  <cellPage v-else-if="index === 4" />
             </scroll-view>
           </template>
         </z-swiper-cube>
@@ -39,10 +41,14 @@
             {{ item.name }}
           </z-tabbar-item>
         </z-tabbar>
-  </view>
+    </view>
+  </z-config-provider>
 </template>
 
 <script>
+import { computed } from 'vue'
+// @ts-ignore
+import { useThemeStore } from '@/store'
 import buttonPage from '@/pages/button/button.vue'
 import cellPage from '@/pages/cell/cell.vue'
 import dialogPage from '@/pages/dialog/dialog.vue'
@@ -51,6 +57,14 @@ import cascaderPage from '@/pages/cascader/cascader.vue'
 
 export default {
   components: { buttonPage, cellPage, dialogPage, fieldPage, cascaderPage },
+  setup() {
+    // 页面根节点也需要主题容器，否则 cube 的 var(--z-background-2)
+    // 只会取到 :root/page 上的浅色值，深色模式下旋转时仍会露出白底
+    const store = useThemeStore()
+    return {
+      theme: computed(() => store.theme)
+    }
+  },
   data() {
     return {
         activeIndex2: 0,
@@ -89,6 +103,7 @@ export default {
   methods: {
     onChange2(index) {
       console.log('demo2 change:', index)
+      this.active = index;
     },
     tabbarChange(e){
         console.log('切换导航栏', e)

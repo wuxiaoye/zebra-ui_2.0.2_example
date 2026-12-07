@@ -96,7 +96,7 @@
           placeholder="请输入验证码"
         >
           <template #button>
-            <z-button size="mini" type="primary">发送验证码</z-button>
+            <z-button size="mini" type="primary" @tap="tap_yan">发送验证码</z-button>
           </template>
         </z-field>
       </demo-block>
@@ -211,4 +211,8 @@ const phone = ref('')
 const sms = ref('')
 const message = ref('')
 const formatter = (value: string) => value.replace(/\d/g, '')
+
+const tap_yan = ()=>{
+    console.log('触发-发送验证码')
+}
 </script>

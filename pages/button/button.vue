@@ -3,7 +3,7 @@
     <view class="demo-button">
       <demo-block title="按钮类型">
         <view class="demo-button-item">
-          <z-button type="primary">主要按钮</z-button>
+          <z-button type="primary" @tap="ce_shi">主要按钮</z-button>
         </view>
         <view class="demo-button-item">
           <z-button type="success">成功按钮</z-button>
@@ -194,6 +194,10 @@
     import { ref } from 'vue'
     
     let test_loading = ref(false)
+    
+    const ce_shi = ()=>{
+        console.log('点击了按钮')
+    }
 </script>
 <style scoped lang="scss">
 .demo-button {

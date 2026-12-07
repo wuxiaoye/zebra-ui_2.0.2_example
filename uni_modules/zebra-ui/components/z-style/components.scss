@@ -2,23 +2,23 @@
   /* 卡片外阴影样式 -超大*/
   --zzz-shadow-more-big: 0.4rem 0.4rem 0.8rem var(--zzz-shadow-vars-black),  -0.4rem -0.4rem 0.8rem var(--zzz-shadow-vars-white);
   /* 卡片外阴影样式 -大一些*/
-  --zzz-shadow-big: 6px 6px 12px var(--zzz-shadow-vars-black), -4px -4px 10px var(--zzz-shadow-vars-white);
+  --zzz-shadow-big: 6px 6px 10px var(--zzz-shadow-vars-black), -4px -4px 10px var(--zzz-shadow-vars-white);
    /* 卡片外阴影样式 */
-  --zzz-shadow:  3px 3px 6px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
+  --zzz-shadow:  3px 3px 5px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
    /* 卡片外阴影样式 - 小一些*/
-  --zzz-shadow-mini: 2px 2px 4px var(--zzz-shadow-vars-black), -1px -1px 3px var(--zzz-shadow-vars-white);
+  --zzz-shadow-mini: 2px 2px 4px var(--zzz-shadow-vars-black), -1px -1px 4px var(--zzz-shadow-vars-white);
    
    /* 内凹阴影-大一些 */
    --zzz-shadow-inset-more-big: inset 0.4rem 0.4rem 0.8rem var(--zzz-shadow-vars-black), inset -0.4rem -0.4rem 0.8rem var(--zzz-shadow-vars-white);
    /* 内凹阴影 */
   --zzz-shadow-inset: inset 2px 2px 4px var(--zzz-shadow-vars-black), inset -2px -2px 4px var(--zzz-shadow-vars-white);
    /* 内凹阴影-小一些 */
-  --zzz-shadow-inset-mini: inset 1px 1px 1px var(--zzz-shadow-vars-black), inset -2px -2px 4px var(--zzz-shadow-vars-white);
+  --zzz-shadow-inset-mini: inset 1px 1px 3px var(--zzz-shadow-vars-black), inset -2px -2px 3px var(--zzz-shadow-vars-white);
   
   /* 浅灰色阴影 - 顶部向上阴影 */
-  --zzz-shadow-grey-light-top: -4rpx -4rpx 16rpx var(--zzz-shadow-vars-grey);
+  --zzz-shadow-grey-light-top: -2px -2px 6px var(--zzz-shadow-vars-grey);
   /* 浅灰色阴影 - 底部阴影 */
-  --zzz-shadow-grey-light-bottom: 4rpx 4rpx 16rpx var(--zzz-shadow-vars-grey);
+  --zzz-shadow-grey-light-bottom: 2px 2px 6px var(--zzz-shadow-vars-grey);
    
    /* 仅有顶部 - 白色阴影 */
   --zzz-shadow-top: -2px -2px 5px var(--zzz-shadow-vars-white);
@@ -946,11 +946,17 @@
     --z-tabbar-item-primary-background-active-text-color: var(--zzz-lv-di-bai-zi); //激活状态-文字与图标颜色
     --z-tabbar-item-primary-background-active-background: linear-gradient(135deg,  var(--zzz-primary-light),  var(--zzz-primary) );//激活状态-背景色
     
+    //z-tabbar2
     --z-tabbar2-text-color: var(--zzz-ri-ye-tong-hui);
     --z-tabbar2-active-text-color: var(--zzz-primary);
     --z-tabbar2-shadow: var(--zzz-shadow);//导航栏外阴影
     --z-tabbar2-active-item-shadow:  inset 4rpx 4rpx 10rpx var(--zzz-shadow-vars-black), inset -4rpx -4rpx 10rpx var(--zzz-shadow-vars-white); //激活元素块阴影，固定颜色
     
+    //z-tabbar3
+    --z-tabbar3-line-color: var(--zzz-primary);
+    --z-tabbar3-active-text-color: var(--zzz-primary);
+    --z-tabbar3-text-color: var(--zzz-ri-ye-tong-hui);
+
     // uploader 上传
     --z-uploader-size: 160rpx;
     --z-uploader-icon-size: 48rpx;
@@ -1040,7 +1046,6 @@ page {
     --zzz-greyDark-2: #95a4c7;
     --zzz-greyDark-3: #9baacf; //更浅一些
     
-    // Color Palette
     --z-black: #000;
     --z-white: #fff;
     
@@ -1059,13 +1064,12 @@ page {
     --z-orange: #ff976a;
     --z-orange-dark: #ed6a0c;
     --z-orange-light: #fffbe8;
-    --z-green: #07c160;
+    --z-green: var(--zzz-primary);
+    --z-zi: var(--zzz-secondary);
     
-    // Gradient Colors
     --z-gradient-red: linear-gradient(to right, #ff6034, #ee0a24);
     --z-gradient-orange: linear-gradient(to right, #ffd01e, #ff8917);
     
-    // Component Colors
     --z-primary-color: var(--zzz-primary);
     --z-success-color: var(--zzz-primary);
     --z-danger-color: var(--z-red);
@@ -1087,7 +1091,7 @@ page {
     --zzz-shadow-vars-black: #c8d0e7; //常用于下边阴影-黑色
     --zzz-shadow-vars-grey: #c8d0e7; //常用于下边阴影-灰色
     //白天-有阴影，夜间-无阴影
-    --zzz-ri-shadow_ye-wu: 3px 3px 6px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
+    --zzz-ri-shadow_ye-wu: 3px 3px 5px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
     //白天-无阴影，夜间-有阴影。用于dialog外框阴影。
     --zzz-ri-wu_ye-shadow: 0 0 0;
     
@@ -1151,6 +1155,45 @@ page {
     --zzz-greyDark-2: #95a4c7;
     --zzz-greyDark-3: #9baacf; //更浅一些
     
+    --z-black: #000;
+    --z-white: #fff;
+    
+    --z-gray-1: #f7f8fa;
+    --z-gray-2: #f2f3f5;
+    --z-gray-3: #ebedf0;
+    --z-gray-4: #dcdee0;
+    // --z-gray-5: #c8c9cc;
+    --z-gray-5: var(--zzz-greyDark);
+    --z-gray-6: #969799;
+    --z-gray-7: #646566;
+    --z-gray-8: #333;
+    
+    --z-red: #ee0a24;
+    --z-blue: #1989fa;
+    --z-orange: #ff976a;
+    --z-orange-dark: #ed6a0c;
+    --z-orange-light: #fffbe8;
+    --z-green: var(--zzz-primary);
+    --z-zi: var(--zzz-secondary);
+    
+    --z-gradient-red: linear-gradient(to right, #ff6034, #ee0a24);
+    --z-gradient-orange: linear-gradient(to right, #ffd01e, #ff8917);
+    
+    --z-primary-color: var(--zzz-primary);
+    --z-success-color: var(--zzz-primary);
+    --z-danger-color: var(--z-red);
+    --z-warning-color: var(--z-orange);
+    --z-active-opacity: 0.6;
+    --z-disabled-opacity: 0.5;
+    
+    --z-text-color: #f5f5f5;
+    --z-text-color-2: #707070;
+    --z-text-color-3: #4d4d4d;
+    --z-active-color: #3a3a3c;
+    --z-background: #000;
+    --z-background-2: #191919;
+    --z-background-3: #37363b;
+    
     //======夜间样式======
     --zzz-shadow-vars-white: #7b7a79; //常用于上边阴影-白色
     --zzz-shadow-vars-black: #555555; //常用于下边阴影-黑色
@@ -1195,15 +1238,8 @@ page {
     //白天-有阴影，夜间-无阴影
     --zzz-ri-shadow_ye-wu: 0 0 0;
     //白天-无阴影，夜间-有阴影。用于dialog外框阴影。
-    --zzz-ri-wu_ye-shadow: 3px 3px 6px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
+    --zzz-ri-wu_ye-shadow: 3px 3px 5px var(--zzz-shadow-vars-black), -2px -2px 5px var(--zzz-shadow-vars-white);
     
-    --z-text-color: #f5f5f5;
-    --z-text-color-2: #707070;
-    --z-text-color-3: #4d4d4d;
-    --z-active-color: #3a3a3c;
-    --z-background: #000;
-    --z-background-2: #191919;
-    --z-background-3: #37363b;
     @include z-theme-vars;
 }
 

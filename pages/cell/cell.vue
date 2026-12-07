@@ -4,6 +4,7 @@
         
         <view class="pa-20 text-size-n text-greyDark">基本用法</view>
       <demo-block :card="false">
+          
         <z-cell-group :border="false" class="add_shadow">
           <z-cell title="单元格" value="内容" />
           <z-cell title="单元格" value="内容" label="描述信息" />
@@ -80,7 +81,9 @@
   </DemoPage>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+    
+</script>
 
 <style lang="scss" scoped>
 .demo-cell {
