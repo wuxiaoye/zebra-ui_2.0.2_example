@@ -95,7 +95,7 @@ const props = defineProps({
   // 新增：是否开启外层wrapper阴影，可选，默认false
     isBoxShadow: {
         type: Boolean,
-        default: true
+        default: false
     },
     // 新增：wrapper 的 z-index 层级，专门给 tabs 组件的 card 模式使用
       wrapperZIndex: {

@@ -26,8 +26,8 @@
         </z-row>
       </demo-block>
       
-      <demo-block title="无阴影">
-          <z-badge :content="99" :is-box-shadow="false">
+      <demo-block title="有阴影">
+          <z-badge :content="99" :is-box-shadow="true">
             <view class="child" />
           </z-badge>
       </demo-block>
